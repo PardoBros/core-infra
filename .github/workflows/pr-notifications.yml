@@ -27,16 +27,16 @@ jobs:
       github.event.sender.type != 'Bot'
     steps:
       - name: Checkout Infra Scripts
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           repository: pardoBros/core-infra
           path: infra-scripts
           sparse-checkout: scripts
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.9"
+          python-version: "3.13"
 
       - name: Run DM Logic
         run: |
